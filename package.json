@@ -1,0 +1,19 @@
+{
+  "name": "week10",
+  "version": "1.0.0",
+  "description": "This is lab 8.",
+  "main": "index.js",
+  "scripts": {
+    "sass-build": "sass --no-source-map scss:css"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/masirmohammadjave001"
+  },
+  "author": "Masir",
+  "license": "ISC",
+  "dependencies": {
+    "bootstrap": "^5.3.8",
+    "sass": "^1.94.0"
+  }
+}
